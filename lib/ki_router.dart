@@ -1,5 +1,3 @@
-library;
-
 export 'src/router_context.dart';
 export 'src/route_param.dart';
 export 'src/router.dart';
